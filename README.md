@@ -96,4 +96,4 @@ These files are ignored by Git because they can contain personal data and genera
 ## Notes
 
 - Keep `haarcascade_frontalface_default.xml` in the project root.
-- If tracking fails with an invalid model error, click `Train Model` again to rebuild the model.
+- If tracking fails with an invalid model error, click `Train Model` again to rebuild the model. 
